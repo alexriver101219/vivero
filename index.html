@@ -136,11 +136,10 @@
 
       .holiday-greeting {
         display: flex;
-        flex-wrap: wrap;
         align-items: center;
         justify-content: center;
-        gap: 8px 14px;
-        padding: 12px 16px;
+        gap: 12px;
+        padding: 16px 12px;
         border-bottom: 2px solid #e7bd68;
         background: #722d3a;
         color: #fff8e9;
@@ -150,6 +149,20 @@
       .holiday-greeting span {
         color: #f6d58a;
         font-size: 1.35rem;
+      }
+
+      .holiday-greeting strong {
+        display: block;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 1.5rem;
+        line-height: 1.2;
+        text-wrap: balance;
+      }
+
+      .holiday-greeting p {
+        margin-top: 4px;
+        color: #f6d58a;
+        font-size: 0.9rem;
       }
 
       .hero {
@@ -165,20 +178,17 @@
       .hero::before {
         content: "";
         position: absolute;
-        inset: 0;
+        inset: 0 -1.5% -13%;
         z-index: -2;
-        background:
-          linear-gradient(90deg, rgba(10, 24, 12, 0.82), rgba(10, 24, 12, 0.44) 52%, rgba(10, 24, 12, 0.16)),
-          url("https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1800&q=82") center / cover;
+        background: #264d2c url("assets/portada-vivero.png") center top / cover no-repeat;
       }
 
       .hero::after {
         content: "";
         position: absolute;
-        inset: auto 0 0;
-        height: 38%;
+        inset: 0;
         z-index: -1;
-        background: linear-gradient(0deg, rgba(255, 250, 240, 1), rgba(255, 250, 240, 0));
+        background: linear-gradient(24deg, rgba(10, 24, 12, 0.9), rgba(10, 24, 12, 0.65) 34%, transparent 78%);
       }
 
       .hero-inner {
@@ -336,9 +346,18 @@
 
       .plant-card img {
         width: 100%;
-        height: 190px;
+        aspect-ratio: 1 / 1;
         object-fit: cover;
         background: #dfe7d7;
+      }
+
+      .plant-card img[src="assets/eugenias.png"],
+      .plant-card img[src="assets/pichones.png"] {
+        object-position: center 30%;
+      }
+
+      .plant-card img[src="assets/suculentas.png"] {
+        object-position: center 20%;
       }
 
       .plant-card div {
@@ -621,7 +640,11 @@
         }
 
         .plant-card img {
-          height: 215px;
+          aspect-ratio: 5 / 4;
+        }
+
+        .holiday-greeting strong {
+          font-size: 1.2rem;
         }
 
         .photo-stack img:first-child,
@@ -683,7 +706,11 @@
     <main id="inicio">
       <div class="holiday-greeting">
         <span aria-hidden="true">&#127876; &#10022;</span>
-        <strong>¡Feliz Navidad y próspero año nuevo 2027 les desea Vivero San José!</strong>
+        <div>
+          <strong>¡Feliz Navidad y próspero Año Nuevo 2027!</strong>
+          <p>Les desea Vivero San José</p>
+        </div>
+        <span aria-hidden="true">&#10022;</span>
       </div>
       <section class="hero" aria-label="Vivero con plantas ornamentales">
         <div class="hero-inner">
