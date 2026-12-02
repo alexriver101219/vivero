@@ -335,6 +335,18 @@
         gap: 16px;
       }
 
+      .holiday-tree {
+        height: 350px;
+        margin-top: 28px;
+        background: #c5d3df;
+      }
+
+      .holiday-tree canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
       .plant-card {
         min-height: 320px;
         overflow: hidden;
@@ -562,6 +574,10 @@
       }
 
       @media (max-width: 900px) {
+        .holiday-tree {
+          height: 245px;
+        }
+
         .nav {
           min-height: 62px;
         }
@@ -752,6 +768,8 @@
           <strong>Se acepta pago en efectivo y Nequi</strong>
         </div>
       </section>
+
+      <div class="holiday-tree" role="img" aria-label="Árbol de Navidad en 3D con luces de colores"></div>
 
       <section class="section" id="plantas">
         <div class="wrap">
@@ -968,5 +986,6 @@
         <path d="M9.4 8.6c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.5c.1.2.1.4-.1.6l-.4.5c.6 1 1.4 1.8 2.5 2.4l.6-.7c.2-.2.4-.2.7-.1l1.4.7c.3.2.4.4.4.7 0 .7-.6 1.4-1.3 1.5-1.1.1-2.7-.4-4.2-1.8-1.5-1.4-2.3-3-2.4-4.2 0-.5.1-.9.3-1.3Z" fill="currentColor" />
       </svg>
     </a>
+    <script defer src="assets/arbol-3d.js"></script>
   </body>
 </html>
