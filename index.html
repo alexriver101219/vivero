@@ -134,6 +134,24 @@
         flex: 0 0 auto;
       }
 
+      .holiday-greeting {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 8px 14px;
+        padding: 12px 16px;
+        border-bottom: 2px solid #e7bd68;
+        background: #722d3a;
+        color: #fff8e9;
+        text-align: center;
+      }
+
+      .holiday-greeting span {
+        color: #f6d58a;
+        font-size: 1.35rem;
+      }
+
       .hero {
         min-height: calc(100vh - 68px);
         display: grid;
@@ -663,6 +681,10 @@
     </header>
 
     <main id="inicio">
+      <div class="holiday-greeting">
+        <span aria-hidden="true">&#127876; &#10022;</span>
+        <strong>¡Feliz Navidad y próspero año nuevo 2027 les desea Vivero San José!</strong>
+      </div>
       <section class="hero" aria-label="Vivero con plantas ornamentales">
         <div class="hero-inner">
           <div class="eyebrow">Plantas, tierra y asesoría de compra en Bogotá</div>
